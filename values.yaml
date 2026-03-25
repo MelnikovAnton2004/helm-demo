@@ -1,0 +1,10 @@
+replicaCount: 1
+
+image:
+  repository: lilcheech/devops
+  tag: latest
+
+service:
+  type: NodePort
+  port: 8080
+  nodePort: 30007
